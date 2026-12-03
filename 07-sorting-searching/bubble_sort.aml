@@ -1,0 +1,25 @@
+Algorithm BubbleSort
+version '1.0'
+language C
+
+variable tab : ARRAY[6] of INT
+variable i : INT
+variable j : INT
+variable tmp : INT
+
+begin
+	tab <- [5, 2, 9, 1, 7, 3]
+	for i in 1 to 5 do
+		for j in 1 to 6 - i do
+			if tab[j] > tab[j + 1] then
+				tmp <- tab[j]
+				tab[j] <- tab[j + 1]
+				tab[j + 1] <- tmp
+			end if
+		end for
+	end for
+	for i in 1 to 6 do
+		write(tab[i], "\n")
+	end for
+end
+end algorithm

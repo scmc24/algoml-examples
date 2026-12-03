@@ -1,0 +1,25 @@
+Algorithm PointDistance
+version '1.0'
+language C
+
+structure Point
+	x : INT
+	y : INT
+end structure
+
+function distanceSquared(p : structure Point, q : structure Point) : INT
+begin
+	return (p.x - q.x) * (p.x - q.x) + (p.y - q.y) * (p.y - q.y)
+end function
+
+variable a : structure Point
+variable b : structure Point
+
+begin
+	a.x <- 1
+	a.y <- 2
+	b.x <- 4
+	b.y <- 6
+	write("Distance squared: ", distanceSquared(a, b), "\n")
+end
+end algorithm

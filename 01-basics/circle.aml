@@ -1,0 +1,14 @@
+Algorithm Circle
+version '1.0'
+language C
+
+constant PI : REAL = 3.14159
+variable radius : REAL
+variable area : REAL
+
+begin
+	radius <- 2.0
+	area <- PI * radius * radius
+	write("Area: ", area, "\n")
+end
+end algorithm

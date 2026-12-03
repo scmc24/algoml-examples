@@ -1,0 +1,17 @@
+Algorithm Absolute
+version '1.0'
+language C
+
+function absolute(x : REAL) : REAL
+begin
+	if x < 0.0 then
+		return -x
+	end if
+	return x
+end function
+
+begin
+	write(absolute(-3.5), "\n")
+	write(absolute(2.25), "\n")
+end
+end algorithm

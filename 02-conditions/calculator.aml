@@ -1,0 +1,30 @@
+Algorithm Calculator
+version '1.0'
+language C
+
+variable a : INT
+variable b : INT
+variable choice : INT
+
+begin
+	read(a)
+	read(b)
+	read(choice)
+	switch (choice) :
+		case 1 :
+			write(a, " + ", b, " = ", a + b, "\n")
+		case 2 :
+			write(a, " - ", b, " = ", a - b, "\n")
+		case 3 :
+			write(a, " x ", b, " = ", a * b, "\n")
+		case 4 :
+			if b = 0 then
+				write("Division by zero\n")
+			else
+				write(a, " / ", b, " = ", a / b, "\n")
+			end if
+		default :
+			write("Unknown operation\n")
+	end switch
+end
+end algorithm

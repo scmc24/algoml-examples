@@ -1,0 +1,23 @@
+Algorithm MaxOfThree
+version '1.0'
+language C
+
+variable a : INT
+variable b : INT
+variable c : INT
+variable max : INT
+
+begin
+	read(a)
+	read(b)
+	read(c)
+	max <- a
+	if b > max then
+		max <- b
+	end if
+	if c > max then
+		max <- c
+	end if
+	write("The largest is ", max, "\n")
+end
+end algorithm

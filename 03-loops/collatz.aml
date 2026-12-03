@@ -1,0 +1,21 @@
+Algorithm Collatz
+version '1.0'
+language C
+
+variable n : INT
+variable steps : INT
+
+begin
+	read(n)
+	steps <- 0
+	while n <> 1 do
+		if n mod 2 = 0 then
+			n <- n div 2
+		else
+			n <- 3 * n + 1
+		end if
+		steps <- steps + 1
+	end while
+	write("Reached 1 in ", steps, " steps\n")
+end
+end algorithm

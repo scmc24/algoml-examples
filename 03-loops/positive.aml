@@ -1,0 +1,14 @@
+Algorithm Positive
+version '1.0'
+language C
+
+variable n : INT
+
+begin
+	repeat
+		write("Enter a positive number: ")
+		read(n)
+	until n > 0
+	write("Thank you, you entered ", n, "\n")
+end
+end algorithm

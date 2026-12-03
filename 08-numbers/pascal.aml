@@ -1,0 +1,23 @@
+Algorithm Pascal
+version '1.0'
+language C
+
+variable row : ARRAY[7] of INT
+variable n : INT
+variable k : INT
+
+begin
+	for n in 1 to 7 do
+		row[n] <- 1
+		k <- n - 1
+		while k >= 2 do
+			row[k] <- row[k] + row[k - 1]
+			k <- k - 1
+		end while
+		for k in 1 to n do
+			write(row[k], " ")
+		end for
+		write("\n")
+	end for
+end
+end algorithm

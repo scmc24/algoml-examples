@@ -1,0 +1,20 @@
+Algorithm ReverseArray
+version '1.0'
+language C
+
+variable t : ARRAY[6] of INT
+variable i : INT
+variable tmp : INT
+
+begin
+	t <- [1, 2, 3, 4, 5, 6]
+	for i in 1 to 3 do
+		tmp <- t[i]
+		t[i] <- t[7 - i]
+		t[7 - i] <- tmp
+	end for
+	for i in 1 to 6 do
+		write(t[i], "\n")
+	end for
+end
+end algorithm

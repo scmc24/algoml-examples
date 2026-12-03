@@ -1,0 +1,18 @@
+Algorithm Weekday
+version '1.0'
+language C
+
+variable day : INT
+
+begin
+	read(day)
+	switch (day) :
+		case 6 :
+			write("Saturday: weekend\n")
+		case 7 :
+			write("Sunday: weekend\n")
+		default :
+			write("Weekday\n")
+	end switch
+end
+end algorithm

@@ -1,0 +1,17 @@
+Algorithm Sign
+version '1.0'
+language C
+
+variable x : INT
+
+begin
+	read(x)
+	if x > 0 then
+		write("positive\n")
+	elseif x < 0 then
+		write("negative\n")
+	else
+		write("zero\n")
+	end if
+end
+end algorithm

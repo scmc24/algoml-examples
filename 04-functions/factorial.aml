@@ -1,0 +1,21 @@
+Algorithm Factorial
+version '1.0'
+language C
+
+function factorial(n : INT) : INT
+begin
+	if n <= 1 then
+		return 1
+	end if
+	return n * factorial(n - 1)
+end function
+
+variable n : INT
+variable result : INT
+
+begin
+	read(n)
+	result <- factorial(n)
+	write(n, "! = ", result, "\n")
+end
+end algorithm

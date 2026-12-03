@@ -1,0 +1,47 @@
+Algorithm DateCheck
+version '1.0'
+language C
+
+structure Date
+	day : INT
+	month : INT
+	year : INT
+end structure
+
+function before(d1 : structure Date, d2 : structure Date) : INT
+begin
+	if d1.year <> d2.year then
+		if d1.year < d2.year then
+			return 1
+		end if
+		return 0
+	end if
+	if d1.month <> d2.month then
+		if d1.month < d2.month then
+			return 1
+		end if
+		return 0
+	end if
+	if d1.day < d2.day then
+		return 1
+	end if
+	return 0
+end function
+
+variable a : structure Date
+variable b : structure Date
+
+begin
+	a.day <- 14
+	a.month <- 7
+	a.year <- 2025
+	b.day <- 2
+	b.month <- 3
+	b.year <- 2026
+	if before(a, b) = 1 then
+		write("The first date comes first\n")
+	else
+		write("The second date comes first\n")
+	end if
+end
+end algorithm

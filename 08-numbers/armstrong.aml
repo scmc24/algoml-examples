@@ -1,0 +1,24 @@
+Algorithm Armstrong
+version '1.0'
+language C
+
+variable n : INT
+variable x : INT
+variable digit : INT
+variable total : INT
+
+begin
+	for n in 100 to 999 do
+		x <- n
+		total <- 0
+		while x > 0 do
+			digit <- x mod 10
+			total <- total + digit * digit * digit
+			x <- x div 10
+		end while
+		if total = n then
+			write(n, "\n")
+		end if
+	end for
+end
+end algorithm

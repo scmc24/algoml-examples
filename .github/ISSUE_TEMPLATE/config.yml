@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://algoml.scmchost.com/en/docs/
+    about: Read the docs before asking a question.

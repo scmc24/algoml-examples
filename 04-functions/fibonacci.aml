@@ -1,0 +1,28 @@
+Algorithm Fibonacci
+version '1.0'
+language C
+
+function fib(n : INT) : INT
+	variable a : INT
+	variable b : INT
+	variable tmp : INT
+	variable i : INT
+begin
+	a <- 0
+	b <- 1
+	for i in 1 to n do
+		tmp <- a + b
+		a <- b
+		b <- tmp
+	end for
+	return a
+end function
+
+variable i : INT
+
+begin
+	for i in 1 to 10 do
+		write(fib(i), "\n")
+	end for
+end
+end algorithm

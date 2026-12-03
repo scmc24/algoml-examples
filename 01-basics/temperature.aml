@@ -1,0 +1,13 @@
+Algorithm Temperature
+version '1.0'
+language C
+
+variable celsius : REAL
+variable fahrenheit : REAL
+
+begin
+	read(celsius)
+	fahrenheit <- celsius * 9.0 / 5.0 + 32.0
+	write(celsius, " C = ", fahrenheit, " F\n")
+end
+end algorithm

@@ -1,0 +1,16 @@
+Algorithm PowerRecursive
+version '1.0'
+language C
+
+function power(x : INT, n : INT) : INT
+begin
+	if n = 0 then
+		return 1
+	end if
+	return x * power(x, n - 1)
+end function
+
+begin
+	write("2^10 = ", power(2, 10), "\n")
+end
+end algorithm

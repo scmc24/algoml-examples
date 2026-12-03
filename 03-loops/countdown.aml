@@ -1,0 +1,15 @@
+Algorithm Countdown
+version '1.0'
+language C
+
+variable n : INT
+
+begin
+	n <- 5
+	while n > 0 do
+		write(n, "\n")
+		n <- n - 1
+	end while
+	write("Go!\n")
+end
+end algorithm

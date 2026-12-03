@@ -1,0 +1,17 @@
+Algorithm StudentCard
+version '1.0'
+language C
+
+structure Student
+	name : STRING
+	mark : INT
+end structure
+
+variable s : structure Student
+
+begin
+	s.name <- "Ada"
+	s.mark <- 15
+	write(s.name, " got ", s.mark, "/20\n")
+end
+end algorithm

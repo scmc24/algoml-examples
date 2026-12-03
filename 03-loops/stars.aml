@@ -1,0 +1,16 @@
+Algorithm Stars
+version '1.0'
+language C
+
+variable row : INT
+variable col : INT
+
+begin
+	for row in 1 to 5 do
+		for col in 1 to row do
+			write("*")
+		end for
+		write("\n")
+	end for
+end
+end algorithm

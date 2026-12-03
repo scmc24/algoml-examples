@@ -1,0 +1,21 @@
+Algorithm Operators
+version '1.0'
+language C
+
+variable a : INT
+variable b : INT
+variable even : BOOLEAN
+
+begin
+	a <- 17
+	b <- 5
+	write(a div b, "\n")
+	write(a mod b, "\n")
+	even <- a mod 2 = 0
+	if NOT even AND a > b then
+		write("a is odd and greater than b\n")
+	end if
+	a +<- 3
+	write(a, "\n")
+end
+end algorithm

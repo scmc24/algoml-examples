@@ -1,0 +1,8 @@
+Algorithm Hello
+version '1.0'
+language C
+
+begin
+	write("Hello, world!\n")
+end
+end algorithm

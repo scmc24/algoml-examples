@@ -1,0 +1,30 @@
+Algorithm IsPrime
+version '1.0'
+language C
+
+function isPrime(n : INT) : BOOLEAN
+	variable d : INT
+begin
+	if n < 2 then
+		return False
+	end if
+	d <- 2
+	while d * d <= n do
+		if n mod d = 0 then
+			return False
+		end if
+		d <- d + 1
+	end while
+	return True
+end function
+
+variable n : INT
+
+begin
+	for n in 1 to 20 do
+		if isPrime(n) then
+			write(n, "\n")
+		end if
+	end for
+end
+end algorithm

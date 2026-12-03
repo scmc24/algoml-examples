@@ -1,0 +1,17 @@
+Algorithm Average
+version '1.0'
+language C
+
+variable m1 : REAL
+variable m2 : REAL
+variable m3 : REAL
+variable mean : REAL
+
+begin
+	read(m1)
+	read(m2)
+	read(m3)
+	mean <- (m1 + m2 + m3) / 3.0
+	write("Average: ", mean, "\n")
+end
+end algorithm

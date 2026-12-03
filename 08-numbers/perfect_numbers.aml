@@ -1,0 +1,27 @@
+Algorithm PerfectNumbers
+version '1.0'
+language C
+
+function divisorSum(n : INT) : INT
+	variable d : INT
+	variable total : INT
+begin
+	total <- 0
+	for d in 1 to n - 1 do
+		if n mod d = 0 then
+			total <- total + d
+		end if
+	end for
+	return total
+end function
+
+variable n : INT
+
+begin
+	for n in 2 to 1000 do
+		if divisorSum(n) = n then
+			write(n, "\n")
+		end if
+	end for
+end
+end algorithm

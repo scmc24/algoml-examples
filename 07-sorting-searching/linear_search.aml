@@ -1,0 +1,27 @@
+Algorithm LinearSearch
+version '1.0'
+language C
+
+variable t : ARRAY[8] of INT
+variable i : INT
+variable target : INT
+variable position : INT
+
+begin
+	t <- [14, 3, 27, 8, 19, 5, 42, 11]
+	read(target)
+	position <- 0
+	i <- 1
+	while i <= 8 AND position = 0 do
+		if t[i] = target then
+			position <- i
+		end if
+		i <- i + 1
+	end while
+	if position = 0 then
+		write(target, " not found\n")
+	else
+		write(target, " found at position ", position, "\n")
+	end if
+end
+end algorithm

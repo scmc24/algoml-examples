@@ -1,0 +1,17 @@
+Algorithm SumToN
+version '1.0'
+language C
+
+variable n : INT
+variable i : INT
+variable total : INT
+
+begin
+	read(n)
+	total <- 0
+	for i in 1 to n do
+		total <- total + i
+	end for
+	write("1 + 2 + ... + ", n, " = ", total, "\n")
+end
+end algorithm

@@ -1,0 +1,18 @@
+Algorithm Swap
+version '1.0'
+language C
+
+variable a : INT
+variable b : INT
+variable tmp : INT
+
+begin
+	a <- 4
+	b <- 9
+	write("Before: a = ", a, ", b = ", b, "\n")
+	tmp <- a
+	a <- b
+	b <- tmp
+	write("After: a = ", a, ", b = ", b, "\n")
+end
+end algorithm

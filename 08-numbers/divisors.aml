@@ -1,0 +1,16 @@
+Algorithm Divisors
+version '1.0'
+language C
+
+variable n : INT
+variable d : INT
+
+begin
+	read(n)
+	for d in 1 to n do
+		if n mod d = 0 then
+			write(d, "\n")
+		end if
+	end for
+end
+end algorithm

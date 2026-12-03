@@ -1,0 +1,19 @@
+Algorithm Grade
+version '1.0'
+language C
+
+variable mark : INT
+
+begin
+	read(mark)
+	if mark >= 16 then
+		write("Very good\n")
+	elseif mark >= 12 then
+		write("Good\n")
+	elseif mark >= 10 then
+		write("Pass\n")
+	else
+		write("Fail\n")
+	end if
+end
+end algorithm

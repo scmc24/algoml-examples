@@ -1,0 +1,19 @@
+Algorithm Power
+version '1.0'
+language C
+
+variable base : INT
+variable exponent : INT
+variable result : INT
+variable i : INT
+
+begin
+	read(base)
+	read(exponent)
+	result <- 1
+	for i in 1 to exponent do
+		result <- result * base
+	end for
+	write(base, "^", exponent, " = ", result, "\n")
+end
+end algorithm

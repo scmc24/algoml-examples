@@ -1,0 +1,12 @@
+Algorithm EvenNumbers
+version '1.0'
+language C
+
+variable i : INT
+
+begin
+	for i in 1 to 10 do
+		write(2 * i, "\n")
+	end for
+end
+end algorithm

@@ -1,0 +1,21 @@
+Algorithm ReadArray
+version '1.0'
+language C
+
+variable values : ARRAY[5] of INT
+variable x : INT
+variable i : INT
+variable total : INT
+
+begin
+	for i in 1 to 5 do
+		read(x)
+		values[i] <- x
+	end for
+	total <- 0
+	for i in 1 to 5 do
+		total <- total + values[i]
+	end for
+	write("Total: ", total, "\n")
+end
+end algorithm

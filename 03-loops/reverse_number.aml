@@ -1,0 +1,17 @@
+Algorithm ReverseNumber
+version '1.0'
+language C
+
+variable n : INT
+variable reversed : INT
+
+begin
+	read(n)
+	reversed <- 0
+	while n > 0 do
+		reversed <- reversed * 10 + n mod 10
+		n <- n div 10
+	end while
+	write(reversed, "\n")
+end
+end algorithm

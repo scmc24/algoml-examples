@@ -1,0 +1,24 @@
+Algorithm MinMax
+version '1.0'
+language C
+
+function minimum(a : INT, b : INT) : INT
+begin
+	if a < b then
+		return a
+	end if
+	return b
+end function
+
+function maximum(a : INT, b : INT) : INT
+begin
+	if a > b then
+		return a
+	end if
+	return b
+end function
+
+begin
+	write("min = ", minimum(14, 9), ", max = ", maximum(14, 9), "\n")
+end
+end algorithm

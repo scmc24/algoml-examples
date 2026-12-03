@@ -1,0 +1,17 @@
+Algorithm Hanoi
+version '1.0'
+language C
+
+procedure move(n : INT, source : STRING, target : STRING, spare : STRING)
+begin
+	if n > 0 then
+		move(n - 1, source, spare, target)
+		write("Move disk ", n, " from ", source, " to ", target, "\n")
+		move(n - 1, spare, target, source)
+	end if
+end procedure
+
+begin
+	move(3, "A", "C", "B")
+end
+end algorithm

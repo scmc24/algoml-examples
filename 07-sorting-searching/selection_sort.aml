@@ -1,0 +1,28 @@
+Algorithm SelectionSort
+version '1.0'
+language C
+
+variable t : ARRAY[7] of INT
+variable i : INT
+variable j : INT
+variable m : INT
+variable tmp : INT
+
+begin
+	t <- [29, 10, 14, 37, 13, 5, 21]
+	for i in 1 to 6 do
+		m <- i
+		for j in i + 1 to 7 do
+			if t[j] < t[m] then
+				m <- j
+			end if
+		end for
+		tmp <- t[i]
+		t[i] <- t[m]
+		t[m] <- tmp
+	end for
+	for i in 1 to 7 do
+		write(t[i], "\n")
+	end for
+end
+end algorithm

@@ -1,0 +1,15 @@
+Algorithm Greeting
+version '1.0'
+language C
+
+variable name : STRING
+variable age : INT
+
+begin
+	write("What is your name? ")
+	read(name)
+	write("How old are you? ")
+	read(age)
+	write("Hello ", name, ", next year you will be ", age + 1, ".\n")
+end
+end algorithm

@@ -1,0 +1,36 @@
+name: Feature my project
+description: Ask for your AlgoML project to be featured on the website.
+title: "Feature: "
+labels: [feature-request]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: owner/name of the public GitHub repository
+      placeholder: alice/algorithms-course
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Teaching, Exercises, Algorithms, Tools]
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What is it?
+      description: Who is it for, and what will people find in it?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The repository has the topic algoml-lang
+          required: true
+        - label: The .aml files generate without errors
+          required: true

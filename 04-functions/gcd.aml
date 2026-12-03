@@ -1,0 +1,24 @@
+Algorithm Gcd
+version '1.0'
+language C
+
+function gcd(a : INT, b : INT) : INT
+	variable r : INT
+begin
+	while b <> 0 do
+		r <- a mod b
+		a <- b
+		b <- r
+	end while
+	return a
+end function
+
+variable x : INT
+variable y : INT
+
+begin
+	read(x)
+	read(y)
+	write("gcd = ", gcd(x, y), "\n")
+end
+end algorithm

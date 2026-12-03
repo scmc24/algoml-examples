@@ -1,0 +1,24 @@
+Algorithm SecondLargest
+version '1.0'
+language C
+
+variable t : ARRAY[7] of INT
+variable i : INT
+variable first : INT
+variable second : INT
+
+begin
+	t <- [12, 45, 7, 45, 30, 18, 3]
+	first <- t[1]
+	second <- 0
+	for i in 2 to 7 do
+		if t[i] > first then
+			second <- first
+			first <- t[i]
+		elseif t[i] < first AND t[i] > second then
+			second <- t[i]
+		end if
+	end for
+	write("Largest: ", first, ", second: ", second, "\n")
+end
+end algorithm

@@ -1,0 +1,20 @@
+Algorithm ShiftLeft
+version '1.0'
+language C
+
+variable t : ARRAY[5] of INT
+variable i : INT
+variable first : INT
+
+begin
+	t <- [10, 20, 30, 40, 50]
+	first <- t[1]
+	for i in 1 to 4 do
+		t[i] <- t[i + 1]
+	end for
+	t[5] <- first
+	for i in 1 to 5 do
+		write(t[i], "\n")
+	end for
+end
+end algorithm

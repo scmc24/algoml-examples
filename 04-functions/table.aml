@@ -1,0 +1,16 @@
+Algorithm Table
+version '1.0'
+language C
+
+procedure printTable(n : INT)
+	variable i : INT
+begin
+	for i in 1 to 5 do
+		write(n, " x ", i, " = ", n * i, "\n")
+	end for
+end procedure
+
+begin
+	printTable(7)
+end
+end algorithm

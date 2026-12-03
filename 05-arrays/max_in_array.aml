@@ -1,0 +1,19 @@
+Algorithm MaxInArray
+version '1.0'
+language C
+
+variable values : ARRAY[6] of INT
+variable i : INT
+variable max : INT
+
+begin
+	values <- [14, 3, 27, 8, 19, 5]
+	max <- values[1]
+	for i in 1 to 6 do
+		if values[i] > max then
+			max <- values[i]
+		end if
+	end for
+	write("Max: ", max, "\n")
+end
+end algorithm

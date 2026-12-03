@@ -1,0 +1,15 @@
+Algorithm Minutes
+version '1.0'
+language C
+
+variable total : INT
+variable hours : INT
+variable minutes : INT
+
+begin
+	read(total)
+	hours <- total div 60
+	minutes <- total mod 60
+	write(total, " minutes = ", hours, " h ", minutes, " min\n")
+end
+end algorithm

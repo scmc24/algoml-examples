@@ -1,0 +1,22 @@
+Algorithm RectangleArea
+version '1.0'
+language C
+
+structure Rectangle
+	width : INT
+	height : INT
+end structure
+
+function area(r : structure Rectangle) : INT
+begin
+	return r.width * r.height
+end function
+
+variable r : structure Rectangle
+
+begin
+	r.width <- 8
+	r.height <- 5
+	write("Area: ", area(r), "\n")
+end
+end algorithm

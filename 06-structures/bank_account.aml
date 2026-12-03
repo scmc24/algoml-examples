@@ -1,0 +1,19 @@
+Algorithm BankAccount
+version '1.0'
+language C
+
+structure Account
+	owner : STRING
+	balance : REAL
+end structure
+
+variable acc : structure Account
+
+begin
+	acc.owner <- "Ada"
+	acc.balance <- 100.0
+	acc.balance <- acc.balance + 50.5
+	acc.balance <- acc.balance - 20.0
+	write(acc.owner, " has ", acc.balance, " on her account\n")
+end
+end algorithm

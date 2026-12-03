@@ -1,0 +1,17 @@
+Algorithm DigitSum
+version '1.0'
+language C
+
+variable n : INT
+variable total : INT
+
+begin
+	read(n)
+	total <- 0
+	while n > 0 do
+		total <- total + n mod 10
+		n <- n div 10
+	end while
+	write("Sum of the digits: ", total, "\n")
+end
+end algorithm

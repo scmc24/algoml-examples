@@ -1,0 +1,19 @@
+Algorithm PrimeFactors
+version '1.0'
+language C
+
+variable n : INT
+variable d : INT
+
+begin
+	read(n)
+	d <- 2
+	while n > 1 do
+		while n mod d = 0 do
+			write(d, "\n")
+			n <- n div d
+		end while
+		d <- d + 1
+	end while
+end
+end algorithm
