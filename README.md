@@ -3,7 +3,7 @@
 The official example programs of [AlgoML](https://algoml.scmchost.com), the algorithmic language for learning and teaching programming.
 Write an algorithm once, generate it in C, Java or Python.
 
-There are 61 programs, sorted by topic, from the first `write` to sorting algorithms.
+There are 74 programs, sorted by topic, from the first `write` to sorting algorithms, collections, linked lists and trees.
 Every one of them is checked automatically: it is generated in each language, compiled, run,
 and its output is compared with the expected one.
 
@@ -95,6 +95,7 @@ The output must match `04-functions/gcd.expected`.
 | [`hanoi.aml`](04-functions/hanoi.aml) | Towers of Hanoi with a recursive procedure. |  |
 | [`is_prime.aml`](04-functions/is_prime.aml) | Prime numbers up to 20 with a BOOLEAN function. |  |
 | [`lcm.aml`](04-functions/lcm.aml) | Least common multiple, using gcd. |  |
+| [`mention.aml`](04-functions/mention.aml) | Functions that return a STRING. |  |
 | [`min_max.aml`](04-functions/min_max.aml) | Two small functions: minimum and maximum. |  |
 | [`power_recursive.aml`](04-functions/power_recursive.aml) | Power of a number, recursive version. |  |
 | [`table.aml`](04-functions/table.aml) | Multiplication table in a procedure. |  |
@@ -141,6 +142,32 @@ The output must match `04-functions/gcd.expected`.
 | [`perfect_numbers.aml`](08-numbers/perfect_numbers.aml) | Perfect numbers below 1000. |  |
 | [`prime_factors.aml`](08-numbers/prime_factors.aml) | Prime factorisation. | yes |
 | [`sieve.aml`](08-numbers/sieve.aml) | Sieve of Eratosthenes up to 50. |  |
+
+### Collections
+
+Needs AlgoML 1.2.0 or later. Collections are generated in Java and Python, not in C yet.
+
+| File | What it does | Reads input |
+| --- | --- | --- |
+| [`binary_with_stack.aml`](09-collections/binary_with_stack.aml) | Write a number in binary with a stack. | yes |
+| [`distinct_values.aml`](09-collections/distinct_values.aml) | Count distinct values with a set. |  |
+| [`grade_book.aml`](09-collections/grade_book.aml) | A map from names to marks. |  |
+| [`list_average.aml`](09-collections/list_average.aml) | Read marks into a list and compute the average. | yes |
+| [`list_basics.aml`](09-collections/list_basics.aml) | Add, insert, read and remove in a list. |  |
+| [`students_list.aml`](09-collections/students_list.aml) | A list of pointers to structures. |  |
+| [`votes.aml`](09-collections/votes.aml) | Count votes with a map. | yes |
+| [`waiting_line.aml`](09-collections/waiting_line.aml) | A waiting line with a queue. |  |
+
+### Pointers
+
+Needs AlgoML 1.2.0 or later. Generated in C, Java and Python.
+
+| File | What it does | Reads input |
+| --- | --- | --- |
+| [`append_list.aml`](10-pointers/append_list.aml) | Add at the end of a linked list. | yes |
+| [`binary_tree.aml`](10-pointers/binary_tree.aml) | Binary search tree: insert, sorted walk, height. |  |
+| [`linked_list.aml`](10-pointers/linked_list.aml) | Build, walk and free a linked list. |  |
+| [`linked_stack.aml`](10-pointers/linked_stack.aml) | A stack made of linked cells. |  |
 
 ## Learn more
 

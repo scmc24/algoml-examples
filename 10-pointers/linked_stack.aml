@@ -1,0 +1,43 @@
+Algorithm LinkedStack
+version '1.0'
+language C
+
+structure Cell
+	value : INT
+	below : pointer to structure Cell
+end structure
+
+variable top : pointer to structure Cell
+
+procedure push(v : INT)
+	variable c : pointer to structure Cell
+begin
+	c <- new structure Cell
+	c^.value <- v
+	c^.below <- top
+	top <- c
+end procedure
+
+function pop() : INT
+	variable c : pointer to structure Cell
+	variable v : INT
+begin
+	c <- top
+	v <- c^.value
+	top <- c^.below
+	free(c)
+	return v
+end function
+
+begin
+	top <- NIL
+	push(1)
+	push(2)
+	push(3)
+	write(pop(), "\n")
+	push(4)
+	while top <> NIL do
+		write(pop(), "\n")
+	end while
+end
+end algorithm

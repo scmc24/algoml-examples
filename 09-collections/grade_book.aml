@@ -1,0 +1,19 @@
+Algorithm GradeBook
+version '1.0'
+language JAVA
+
+variable book : MAP of STRING to REAL
+
+begin
+	book.put("Ada", 15.5)
+	book.put("Alan", 12)
+	book.put("Grace", 17.25)
+	book.put("Alan", 13)
+	write("Students: ", book.size(), "\n")
+	write("Alan: ", book.get("Alan"), "\n")
+	book.remove("Ada")
+	if NOT book.containsKey("Ada") then
+		write("Ada removed\n")
+	end if
+end
+end algorithm

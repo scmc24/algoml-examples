@@ -1,0 +1,36 @@
+Algorithm StudentsList
+version '1.0'
+language JAVA
+
+structure Student
+	name : STRING
+	mark : INT
+end structure
+
+variable students : LIST of pointer to structure Student
+variable s : pointer to structure Student
+variable i : INT
+variable best : INT
+
+begin
+	s <- new structure Student
+	s^.name <- "Ada"
+	s^.mark <- 15
+	students.add(s)
+	s <- new structure Student
+	s^.name <- "Alan"
+	s^.mark <- 18
+	students.add(s)
+	s <- new structure Student
+	s^.name <- "Grace"
+	s^.mark <- 12
+	students.add(s)
+	best <- 1
+	for i in 2 to students.size() do
+		if students.get(i)^.mark > students.get(best)^.mark then
+			best <- i
+		end if
+	end for
+	write("Best: ", students.get(best)^.name, " with ", students.get(best)^.mark, "\n")
+end
+end algorithm

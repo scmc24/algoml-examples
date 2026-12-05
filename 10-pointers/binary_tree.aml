@@ -1,0 +1,64 @@
+Algorithm BinaryTree
+version '1.0'
+language C
+
+structure Tree
+	key : INT
+	left : pointer to structure Tree
+	right : pointer to structure Tree
+end structure
+
+function insert(root : pointer to structure Tree, k : INT) : pointer to structure Tree
+	variable n : pointer to structure Tree
+begin
+	if root = NIL then
+		n <- new structure Tree
+		n^.key <- k
+		return n
+	end if
+	if k < root^.key then
+		root^.left <- insert(root^.left, k)
+	else
+		root^.right <- insert(root^.right, k)
+	end if
+	return root
+end function
+
+procedure inOrder(root : pointer to structure Tree)
+begin
+	if root <> NIL then
+		inOrder(root^.left)
+		write(root^.key, "\n")
+		inOrder(root^.right)
+	end if
+end procedure
+
+function height(root : pointer to structure Tree) : INT
+	variable hl : INT
+	variable hr : INT
+begin
+	if root = NIL then
+		return 0
+	end if
+	hl <- height(root^.left)
+	hr <- height(root^.right)
+	if hl > hr then
+		return hl + 1
+	end if
+	return hr + 1
+end function
+
+variable root : pointer to structure Tree
+variable t : ARRAY[7] of INT
+variable i : INT
+
+begin
+	t <- [50, 30, 70, 20, 40, 60, 80]
+	root <- NIL
+	for i in 1 to 7 do
+		root <- insert(root, t[i])
+	end for
+	inOrder(root)
+	write("Height: ", height(root), "\n")
+end
+end algorithm

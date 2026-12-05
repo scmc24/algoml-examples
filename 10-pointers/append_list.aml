@@ -1,0 +1,36 @@
+Algorithm AppendList
+version '1.0'
+language C
+
+structure Node
+	value : INT
+	next : pointer to structure Node
+end structure
+
+variable head : pointer to structure Node
+variable tail : pointer to structure Node
+variable p : pointer to structure Node
+variable x : INT
+variable i : INT
+
+begin
+	head <- NIL
+	tail <- NIL
+	for i in 1 to 4 do
+		read(x)
+		p <- new structure Node
+		p^.value <- x
+		if head = NIL then
+			head <- p
+		else
+			tail^.next <- p
+		end if
+		tail <- p
+	end for
+	p <- head
+	while p <> NIL do
+		write(p^.value, "\n")
+		p <- p^.next
+	end while
+end
+end algorithm

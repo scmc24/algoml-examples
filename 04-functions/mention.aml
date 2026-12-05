@@ -1,0 +1,37 @@
+Algorithm Mention
+version '1.0'
+language C
+
+function mention(mark : INT) : STRING
+	variable label : STRING
+begin
+	if mark >= 16 then
+		label <- "Very good"
+	elseif mark >= 12 then
+		label <- "Good"
+	elseif mark >= 10 then
+		label <- "Pass"
+	else
+		label <- "Fail"
+	end if
+	return label
+end function
+
+function better(a : STRING, b : STRING, markA : INT, markB : INT) : STRING
+begin
+	if markA >= markB then
+		return a
+	end if
+	return b
+end function
+
+variable result : STRING
+
+begin
+	write(mention(17), "\n")
+	result <- mention(13)
+	write(result, "\n")
+	write(mention(8), "\n")
+	write("Best: ", better("Ada", "Alan", 14, 17), "\n")
+end
+end algorithm

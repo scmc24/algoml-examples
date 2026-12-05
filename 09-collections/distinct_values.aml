@@ -1,0 +1,19 @@
+Algorithm DistinctValues
+version '1.0'
+language JAVA
+
+variable t : ARRAY[10] of INT
+variable seen : SET of INT
+variable i : INT
+
+begin
+	t <- [4, 7, 4, 1, 7, 7, 9, 1, 4, 2]
+	for i in 1 to 10 do
+		seen.add(t[i])
+	end for
+	write(seen.size(), " distinct values\n")
+	if seen.contains(9) AND NOT seen.contains(5) then
+		write("9 is there, 5 is not\n")
+	end if
+end
+end algorithm

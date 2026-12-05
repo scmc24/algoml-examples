@@ -1,0 +1,37 @@
+Algorithm LinkedList
+version '1.0'
+language C
+
+structure Node
+	value : INT
+	next : pointer to structure Node
+end structure
+
+variable head : pointer to structure Node
+variable p : pointer to structure Node
+variable i : INT
+variable total : INT
+
+begin
+	head <- NIL
+	for i in 1 to 5 do
+		p <- new structure Node
+		p^.value <- i * 10
+		p^.next <- head
+		head <- p
+	end for
+	total <- 0
+	p <- head
+	while p <> NIL do
+		write(p^.value, "\n")
+		total <- total + p^.value
+		p <- p^.next
+	end while
+	write("Total: ", total, "\n")
+	while head <> NIL do
+		p <- head
+		head <- head^.next
+		free(p)
+	end while
+end
+end algorithm

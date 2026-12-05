@@ -1,0 +1,19 @@
+Algorithm WaitingLine
+version '1.0'
+language JAVA
+
+variable line : QUEUE of STRING
+variable name : STRING
+
+begin
+	line.enqueue("Ada")
+	line.enqueue("Alan")
+	line.enqueue("Grace")
+	write("Next: ", line.peek(), "\n")
+	while NOT line.isEmpty() do
+		name <- line.dequeue()
+		write("Serving ", name, "\n")
+	end while
+	write("Nobody left: ", line.size(), "\n")
+end
+end algorithm

@@ -1,0 +1,23 @@
+Algorithm ListAverage
+version '1.0'
+language JAVA
+
+variable marks : LIST of REAL
+variable x : REAL
+variable n : INT
+variable i : INT
+variable total : REAL
+
+begin
+	read(n)
+	for i in 1 to n do
+		read(x)
+		marks.add(x)
+	end for
+	total <- 0.0
+	for i in 1 to marks.size() do
+		total <- total + marks.get(i)
+	end for
+	write("Average of ", marks.size(), " marks: ", total / marks.size(), "\n")
+end
+end algorithm

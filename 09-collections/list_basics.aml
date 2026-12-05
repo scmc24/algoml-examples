@@ -1,0 +1,22 @@
+Algorithm ListBasics
+version '1.0'
+language JAVA
+
+variable l : LIST of INT
+variable i : INT
+
+begin
+	l.add(10)
+	l.add(20)
+	l.add(30)
+	l.insert(1, 5)
+	l.set(3, 25)
+	write("Size: ", l.size(), "\n")
+	write("First: ", l.get(1), ", last: ", l.get(l.size()), "\n")
+	write("Position of 25: ", l.indexOf(25), "\n")
+	l.removeAt(2)
+	for i in 1 to l.size() do
+		write(l.get(i), "\n")
+	end for
+end
+end algorithm
